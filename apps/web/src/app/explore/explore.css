@@ -1573,7 +1573,10 @@
 @media (max-width: 48rem) {
   .stage__live-panel {
     top: auto;
-    bottom: calc(var(--space-2) + 0.25rem);
+    /* Above the lens dock (which bottom-docks centered at 1.1rem and is
+       ~2.7rem tall): docking at the same band let the dock sit ON TOP of
+       the live toggle and swallow its taps on phones. */
+    bottom: calc(1.1rem + 3.1rem);
     left: var(--space-3);
     transform: none;
   }
